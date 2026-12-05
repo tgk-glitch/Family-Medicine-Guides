@@ -73,8 +73,8 @@ def render(mod, parts):
     m = mod.META
     p = m["prefix"]
     draft = "" if FINAL else '<div class="%s-draftbar">%s</div>' % (p, h.B(
-        "<b>Draft for editor review.</b> This page has not yet been clinically approved by the Medical Editor. Do not use it for patient care. Yellow boxes mark open decisions.",
-        "<b>مسودة لمراجعة المحرر.</b> لم يعتمد المحرر الطبي هذه الصفحة سريريًا بعد. لا تستخدمها في رعاية المرضى. المربعات الصفراء تشير إلى قرارات معلّقة."))
+        "<b>Draft: not final. Needs further review.</b> Written with AI assistance from the sources listed at the end of the page. The Medical Editor has not yet approved it. Do not use it for patient care. Yellow boxes mark open decisions.",
+        "<b>مسودة: غير نهائية وتحتاج إلى مراجعة إضافية.</b> صيغت بمساعدة الذكاء الاصطناعي من المصادر المذكورة في آخر الصفحة، ولم يعتمدها المحرر الطبي بعد. لا تُستخدم في رعاية المرضى. المربعات الصفراء تشير إلى قرارات معلّقة."))
     who = ("pending (AI-assisted draft awaiting Dr. Albaraa Albawab)", "قيد الانتظار (مسودة بمساعدة الذكاء الاصطناعي بانتظار د. البراء البواب)") if not FINAL \
         else ("Dr. Albaraa Albawab", "د. البراء البواب")
     stamp = '<p class="%s-stamp">%s</p>' % (p, h.B(
