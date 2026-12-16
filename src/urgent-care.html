@@ -8,12 +8,12 @@
 <meta content="Point-of-care urgent care protocols | red flags first, condensed steps, at-a-glance dosing." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&amp;family=Almarai:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --paper:#F4F6F2; --paper-2:#EBEEE7; --ink:#1B2A28; --ink-soft:#4B5D59;
-    --line:#D4DAD1; --teal:#1F5C55; --teal-deep:#123C38;
-    --amber:#C98A2C; --red:#B0392C; --card:#FFFFFF; --radius:14px;
+    --paper:#FBFAF6; --paper-2:#EEF0F3; --ink:#17263F; --ink-soft:#5F6676;
+    --line:#D9E0EA; --teal:#14325C; --teal-deep:#0E2445;
+    --amber:#14325C; --red:#B0392C; --card:#FFFFFF; --radius:16px;
   }
   *{box-sizing:border-box;}
   html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
@@ -21,32 +21,32 @@
   html{scroll-behavior:smooth;}
   h2,h3{scroll-margin-top:170px;}
   .uc-topic{scroll-margin-top:150px;}
-  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;-webkit-font-smoothing:antialiased;}
   .wrap{max-width:900px;margin:0 auto;padding:0 24px;}
 
   /* ---------- INTRO ---------- */
   .uc-hero{padding:44px 0 28px;}
   .uc-eyebrow{
-    font-family:'JetBrains Mono',monospace;font-size:0.75rem;letter-spacing:0.08em;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.75rem;letter-spacing:0.08em;
     text-transform:uppercase;color:var(--red);margin:0 0 14px;
   }
   .uc-hero h1{
-    font-family:'Fraunces',serif;font-weight:600;font-size:clamp(1.9rem,4.5vw,2.7rem);
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-weight:600;font-size:clamp(1.9rem,4.5vw,2.7rem);
     line-height:1.12;letter-spacing:-0.015em;margin:0 0 14px;color:var(--teal-deep);
   }
   .uc-hero p{font-size:1.02rem;line-height:1.6;color:var(--ink-soft);max-width:620px;margin:0;}
 
   /* ---------- QUICK JUMP ---------- */
   .uc-jump{
-    position:sticky;top:64px;z-index:80;background:rgba(244,246,242,0.96);
+    position:sticky;top:64px;z-index:80;background:rgba(251,250,246,0.96);
     -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
     border-bottom:1px solid var(--line);padding:12px 0;
     transform:translateZ(0);will-change:transform;
   }
   .uc-jump-inner{max-width:900px;margin:0 auto;padding:0 24px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;}
   .uc-chip{
-    --tag-color:#1F5C55;
-    flex-shrink:0;font-family:'Inter',sans-serif;font-weight:600;font-size:0.78rem;
+    --tag-color:#14325C;
+    flex-shrink:0;font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-weight:600;font-size:0.78rem;
     color:var(--tag-color);background:#EDF2EE;background:color-mix(in srgb, var(--tag-color) 10%, white);
     border:1px solid var(--line);border:1px solid color-mix(in srgb, var(--tag-color) 30%, white);
     padding:7px 13px;border-radius:100px;text-decoration:none;white-space:nowrap;
@@ -56,19 +56,19 @@
   /* ---------- TOPIC ---------- */
   .uc-list{padding:28px 0 90px;display:flex;flex-direction:column;gap:36px;}
   .uc-topic{
-    --tag-color:#1F5C55;
+    --tag-color:#14325C;
     background:var(--card);border:1px solid var(--line);border-radius:18px;
     padding:26px 26px 30px;position:relative;overflow:hidden;
   }
   .uc-topic::before{content:'';position:absolute;top:0;left:0;width:6px;height:100%;background:var(--tag-color);}
   .uc-topic-head{margin-bottom:16px;}
   .uc-cat-pill{
-    display:inline-block;font-family:'JetBrains Mono',monospace;font-size:0.68rem;letter-spacing:0.06em;
+    display:inline-block;font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.68rem;letter-spacing:0.06em;
     text-transform:uppercase;color:var(--tag-color);background:#EDF2EE;background:color-mix(in srgb, var(--tag-color) 12%, white);
     padding:4px 10px;border-radius:100px;font-weight:600;margin-bottom:10px;
   }
   .uc-topic-head h2{
-    font-family:'Fraunces',serif;font-weight:600;font-size:1.5rem;margin:0 0 4px;color:var(--teal-deep);
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-weight:600;font-size:1.5rem;margin:0 0 4px;color:var(--teal-deep);
   }
   .uc-source{font-size:0.78rem;color:var(--ink-soft);font-style:italic;margin:0;}
 
@@ -89,7 +89,7 @@
   }
   .uc-step-body{flex:1;min-width:0;}
   .uc-step-body h4{
-    font-family:'Fraunces',serif;font-size:1.02rem;font-weight:600;margin:0 0 8px;color:var(--teal-deep);
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:1.02rem;font-weight:600;margin:0 0 8px;color:var(--teal-deep);
   }
   .uc-step-body ul{margin:0;padding-left:20px;}
   .uc-step-body li{font-size:0.92rem;line-height:1.55;color:var(--ink);margin-bottom:6px;}
@@ -114,16 +114,16 @@
   }
   .uc-tool-head{display:flex;align-items:center;gap:10px;margin-bottom:4px;}
   .uc-tool-badge{
-    font-family:'JetBrains Mono',monospace;font-size:0.62rem;letter-spacing:0.06em;text-transform:uppercase;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.62rem;letter-spacing:0.06em;text-transform:uppercase;
     color:#fff;background:var(--tag-color);padding:3px 9px;border-radius:100px;font-weight:700;
   }
-  .uc-tool h4{font-family:'Fraunces',serif;font-size:1.05rem;font-weight:600;margin:0;color:var(--teal-deep);}
+  .uc-tool h4{font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:1.05rem;font-weight:600;margin:0;color:var(--teal-deep);}
   .uc-tool-sub{font-size:0.82rem;color:var(--ink-soft);margin:4px 0 14px;}
   .uc-tool-row{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;max-width:280px;}
   .uc-tool-row label{font-size:0.82rem;font-weight:600;color:var(--ink);}
   .uc-tool-row input{
     border:1.5px solid var(--line);border-radius:9px;padding:10px 12px;font-size:0.95rem;
-    font-family:'Inter',sans-serif;background:#fff;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;background:#fff;
   }
   .uc-tool-row input:focus{outline:none;border-color:var(--tag-color);}
   .uc-tool-result{
@@ -137,14 +137,14 @@
   .uc-heart-row label{font-size:0.85rem;font-weight:600;color:var(--ink);width:110px;flex-shrink:0;}
   .uc-heart-row select{
     flex:1;min-width:200px;border:1.5px solid var(--line);border-radius:9px;padding:9px 11px;
-    font-family:'Inter',sans-serif;font-size:0.88rem;background:#fff;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.88rem;background:#fff;
   }
   .uc-heart-row select:focus{outline:none;border-color:var(--tag-color);}
 
   /* ---------- FOOTER ---------- */
   footer{border-top:1px solid var(--line);padding:32px 0 48px;}
   footer p{font-size:0.85rem;color:var(--ink-soft);line-height:1.6;margin:0 0 6px;}
-  footer .mono{font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:var(--ink-soft);}
+  footer .mono{font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.75rem;color:var(--ink-soft);}
 </style>
 <style>/* FMG-WRAP-FIX */ .wrap{width:100%;min-width:0;}</style>
 </head>
@@ -168,11 +168,11 @@
 <a class="uc-chip" href="#peds-resp-distress" style="--tag-color:#C98A2C">Pediatric Respiratory Distress: Bronchiolitis &amp; Croup</a>
 <a class="uc-chip" href="#febrile-infant" style="--tag-color:#C98A2C">Febrile Infant (≤90 Days)</a>
 <a class="uc-chip" href="#adult-status-epilepticus" style="--tag-color:#4A4D8C">Adult Status Epilepticus</a>
-<a class="uc-chip" href="#adult-hypoglycemia" style="--tag-color:#1F5C55">Adult Hypoglycemia</a>
-<a class="uc-chip" href="#htn-crisis" style="--tag-color:#1F5C55">Hypertensive Crisis</a>
-<a class="uc-chip" href="#chest-pain" style="--tag-color:#1F5C55">Chest Pain</a>
-<a class="uc-chip" href="#acute-abdomen" style="--tag-color:#1F5C55">Acute Abdomen &amp; Renal Colic</a>
-<a class="uc-chip" href="#asthma-exacerbation-adult" style="--tag-color:#1F5C55">Asthma Exacerbation (Adult): SINA</a>
+<a class="uc-chip" href="#adult-hypoglycemia" style="--tag-color:#14325C">Adult Hypoglycemia</a>
+<a class="uc-chip" href="#htn-crisis" style="--tag-color:#14325C">Hypertensive Crisis</a>
+<a class="uc-chip" href="#chest-pain" style="--tag-color:#14325C">Chest Pain</a>
+<a class="uc-chip" href="#acute-abdomen" style="--tag-color:#14325C">Acute Abdomen &amp; Renal Colic</a>
+<a class="uc-chip" href="#asthma-exacerbation-adult" style="--tag-color:#14325C">Asthma Exacerbation (Adult): SINA</a>
 <a class="uc-chip" href="#tia-stroke" style="--tag-color:#4A4D8C">TIA &amp; Stroke</a>
 </div>
 </nav>
@@ -463,7 +463,7 @@
         else if (counts[2] + counts[1] >= 2) level = 1;
         else level = 0;
         var labels = [
-          ['Minimal / no dehydration (&lt;3% loss)', '#1F5C55'],
+          ['Minimal / no dehydration (&lt;3% loss)', '#14325C'],
           ['Mild–moderate dehydration (3–9% loss): consider ORT trial', '#C98A2C'],
           ['Severe dehydration (&gt;9% loss): red flag, prepare for EMS/ED', '#B0392C']
         ];
@@ -610,7 +610,7 @@
         var total = 0;
         selects.forEach(function(s){ total += parseInt(s.value,10); });
         var risk, cls;
-        if (total <= 3){ risk = 'Mild'; cls='#1F5C55'; }
+        if (total <= 3){ risk = 'Mild'; cls='#14325C'; }
         else if (total <= 7){ risk = 'Moderate'; cls='#C98A2C'; }
         else { risk = 'Severe'; cls='#B0392C'; }
         r.innerHTML = '<b>Score: ' + total + ' / 12</b>: ' + risk;
@@ -734,7 +734,7 @@
 </div>
 </div>
 </section>
-<section class="uc-topic" id="adult-hypoglycemia" style="--tag-color:#1F5C55">
+<section class="uc-topic" id="adult-hypoglycemia" style="--tag-color:#14325C">
 <div class="uc-topic-head">
 <span class="uc-cat-pill">Adult Emergency</span>
 <h2 id="adult-hypoglycemia-2">Adult Hypoglycemia</h2>
@@ -773,7 +773,7 @@
 </div>
 </div>
 </section>
-<section class="uc-topic" id="htn-crisis" style="--tag-color:#1F5C55">
+<section class="uc-topic" id="htn-crisis" style="--tag-color:#14325C">
 <div class="uc-topic-head">
 <span class="uc-cat-pill">Adult Emergency</span>
 <h2 id="hypertensive-crisis">Hypertensive Crisis</h2>
@@ -819,7 +819,7 @@
 </div>
 </div>
 </section>
-<section class="uc-topic" id="chest-pain" style="--tag-color:#1F5C55">
+<section class="uc-topic" id="chest-pain" style="--tag-color:#14325C">
 <div class="uc-topic-head">
 <span class="uc-cat-pill">Adult Emergency</span>
 <h2 id="chest-pain-2">Chest Pain</h2>
@@ -887,7 +887,7 @@
         var total = 0;
         selects.forEach(function(s){ total += parseInt(s.value,10); });
         var risk, cls;
-        if (total <= 3){ risk = 'Low risk (1.7% MACE): consider discharge if clinically appropriate'; cls='#1F5C55'; }
+        if (total <= 3){ risk = 'Low risk (1.7% MACE): consider discharge if clinically appropriate'; cls='#14325C'; }
         else if (total <= 6){ risk = 'Moderate risk (16.6% MACE): observation / transfer indicated'; cls='#C98A2C'; }
         else { risk = 'High risk (50.1% MACE): urgent transfer indicated'; cls='#B0392C'; }
         r.innerHTML = '<b>Score: ' + total + ' / 10</b>: ' + risk;
@@ -940,7 +940,7 @@
 </div>
 </div>
 </section>
-<section class="uc-topic" id="acute-abdomen" style="--tag-color:#1F5C55">
+<section class="uc-topic" id="acute-abdomen" style="--tag-color:#14325C">
 <div class="uc-topic-head">
 <span class="uc-cat-pill">Adult Emergency</span>
 <h2 id="acute-abdomen-renal-colic">Acute Abdomen &amp; Renal Colic</h2>
@@ -979,7 +979,7 @@
 </div>
 </div>
 </section>
-<section class="uc-topic" id="asthma-exacerbation-adult" style="--tag-color:#1F5C55">
+<section class="uc-topic" id="asthma-exacerbation-adult" style="--tag-color:#14325C">
 <div class="uc-topic-head">
 <span class="uc-cat-pill">Adult Emergency</span>
 <h2 id="asthma-exacerbation-adult-sina">Asthma Exacerbation (Adult): SINA</h2>
