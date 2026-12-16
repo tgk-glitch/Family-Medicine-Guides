@@ -7,7 +7,7 @@
 <meta name="description" content="A family medicine library for Saudi primary care | field guides, urgent care protocols, and a full specialty map.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
 <script src="search-index.js"></script>
 <style>
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
@@ -15,21 +15,21 @@ button,a{-webkit-tap-highlight-color:transparent;}
 img{max-width:100%;height:auto;}
 
   :root{
-    --paper:#F4F6F2; --paper-2:#EBEEE7; --ink:#1B2A28; --ink-soft:#4B5D59;
-    --line:#D4DAD1; --teal:#1F5C55; --teal-deep:#123C38;
-    --amber:#C98A2C; --card:#FFFFFF; --radius:14px;
+    --paper:#FBFAF6; --paper-2:#EEF0F3; --ink:#17263F; --ink-soft:#5F6676;
+    --line:#D9E0EA; --teal:#14325C; --teal-deep:#0E2445;
+    --amber:#14325C; --card:#FFFFFF; --radius:16px;
   }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
-  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;-webkit-font-smoothing:antialiased;}
   .wrap{max-width:960px;margin:0 auto;padding:0 24px;}
   .hero{padding:52px 0 36px;}
   .eyebrow{
-    font-family:'JetBrains Mono',monospace;font-size:0.75rem;letter-spacing:0.08em;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.75rem;letter-spacing:0.08em;
     text-transform:uppercase;color:var(--teal);margin:0 0 16px;
   }
   h1{
-    font-family:'Fraunces',serif;font-weight:600;font-size:clamp(2rem,5vw,3.1rem);
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-weight:600;font-size:clamp(2rem,5vw,3.1rem);
     line-height:1.1;letter-spacing:-0.015em;margin:0 0 16px;color:var(--teal-deep);
   }
   h1 em{font-style:italic;color:var(--amber);}
@@ -43,13 +43,13 @@ img{max-width:100%;height:auto;}
   .search-box:focus-within{border-color:var(--teal);}
   .search-box svg{flex-shrink:0;color:var(--ink-soft);}
   .search-box input{
-    border:none;outline:none;background:none;font-family:'Inter',sans-serif;
+    border:none;outline:none;background:none;font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;
     font-size:1rem;color:var(--ink);width:100%;
   }
   .search-box input::placeholder{color:var(--ink-soft);}
   .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
   .chip{
-    font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:var(--teal-deep);
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.75rem;color:var(--teal-deep);
     background:var(--paper-2);border:1px solid var(--line);padding:7px 12px;
     border-radius:100px;cursor:pointer;
   }
@@ -68,17 +68,17 @@ img{max-width:100%;height:auto;}
   .result-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:6px;}
   .result-heading{font-weight:600;font-size:0.92rem;color:var(--teal-deep);margin:0 0 2px;display:block;}
   .result-guide{
-    font-family:'JetBrains Mono',monospace;font-size:0.66rem;letter-spacing:0.04em;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.66rem;letter-spacing:0.04em;
     text-transform:uppercase;color:var(--ink-soft);margin:0 0 4px;display:block;
   }
   .result-snippet{font-size:0.82rem;line-height:1.45;color:var(--ink-soft);margin:0;display:block;}
   .results-more{
     padding:10px 16px;font-size:0.78rem;color:var(--ink-soft);text-align:center;
-    font-family:'JetBrains Mono',monospace;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;
   }
   .quick{padding:4px 0 8px;}
   .section-label{
-    font-family:'JetBrains Mono',monospace;font-size:0.72rem;letter-spacing:0.08em;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.72rem;letter-spacing:0.08em;
     text-transform:uppercase;color:var(--ink-soft);margin:0 0 16px;display:flex;align-items:center;gap:10px;
   }
   .section-label::after{content:'';flex:1;height:1px;background:var(--line);}
@@ -98,17 +98,17 @@ img{max-width:100%;height:auto;}
     padding:20px 18px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;
     gap:11px;transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease;
   }
-  .cat-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(18,60,56,0.12);border-color:var(--tag-color,var(--teal));}
+  .cat-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(14,36,69,0.12);border-color:var(--tag-color,var(--teal));}
   .cat-icon{
     width:42px;height:42px;border-radius:11px;
     background:#EDF2EE;
-    background:color-mix(in srgb, var(--tag-color,#1F5C55) 13%, white);
-    color:var(--tag-color,#1F5C55);display:flex;align-items:center;justify-content:center;
+    background:color-mix(in srgb, var(--tag-color,#14325C) 13%, white);
+    color:var(--tag-color,#14325C);display:flex;align-items:center;justify-content:center;
   }
-  .cat-card h3{font-family:'Fraunces',serif;font-size:1.06rem;font-weight:600;margin:0;color:var(--teal-deep);line-height:1.25;}
+  .cat-card h3{font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:1.06rem;font-weight:600;margin:0;color:var(--teal-deep);line-height:1.25;}
   .cat-card p{font-size:0.82rem;line-height:1.5;color:var(--ink-soft);margin:0;}
   .cat-count{
-    font-family:'JetBrains Mono',monospace;font-size:0.66rem;letter-spacing:0.05em;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.66rem;letter-spacing:0.05em;
     text-transform:uppercase;color:var(--tag-color,var(--teal));margin-top:auto;
   }
   .no-results{
@@ -118,7 +118,7 @@ img{max-width:100%;height:auto;}
   .no-results.show{display:block;}
   footer{border-top:1px solid var(--line);padding:32px 0 48px;}
   footer p{font-size:0.85rem;color:var(--ink-soft);line-height:1.6;margin:0 0 6px;}
-  footer .mono{font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:var(--ink-soft);}
+  footer .mono{font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.75rem;color:var(--ink-soft);}
 </style>
 <style>/* FMG-WRAP-FIX */ .wrap{width:100%;min-width:0;}</style>
 </head>
@@ -157,7 +157,7 @@ img{max-width:100%;height:auto;}
   <div class="wrap">
     <p class="section-label">Open now</p>
     <div class="quick-row">
-      <a href="geriatrics.html" class="quick-pill" style="--pc:#1F5C55"><span class="quick-dot"></span>Geriatrics Field Guide</a>
+      <a href="geriatrics.html" class="quick-pill" style="--pc:#14325C"><span class="quick-dot"></span>Geriatrics Field Guide</a>
       <a href="adult-asthma.html" class="quick-pill" style="--pc:#2C7A6B"><span class="quick-dot"></span>Adult Asthma</a>
       <a href="asthma.html" class="quick-pill" style="--pc:#C98A2C"><span class="quick-dot"></span>Pediatric Asthma</a>
       <a href="peds-er.html" class="quick-pill" style="--pc:#B0392C"><span class="quick-dot"></span>Pediatric ER Doses</a>
@@ -175,13 +175,13 @@ img{max-width:100%;height:auto;}
 <style>
   .fmg-public{padding:6px 0 18px;}
   .fmg-public-card{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;
-    background:#EAF2F7;border:1.5px solid #BCD3E1;border-radius:18px;padding:20px 22px;text-decoration:none;color:#1B2A28;}
+    background:#EAF2F7;border:1.5px solid #BCD3E1;border-radius:18px;padding:20px 22px;text-decoration:none;color:#17263F;}
   .fmg-public-card:hover{border-color:#2B6A8C;}
   .fmg-public-text{min-width:0;flex:1 1 320px;}
-  .fmg-public-eyebrow{font-family:'JetBrains Mono',monospace;font-size:0.7rem;letter-spacing:0.08em;text-transform:uppercase;color:#2B6A8C;margin:0 0 6px;}
-  .fmg-public-h{font-family:'Fraunces',serif;font-weight:600;font-size:1.3rem;line-height:1.25;color:#123C38;margin:0 0 4px;}
-  .fmg-public-ar{font-family:'IBM Plex Sans Arabic','Inter',sans-serif;font-weight:600;font-size:1.08rem;color:#123C38;margin:0 0 6px;text-align:left;}
-  .fmg-public-p{font-size:0.88rem;line-height:1.55;color:#4B5D59;margin:0;}
+  .fmg-public-eyebrow{font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.7rem;letter-spacing:0.08em;text-transform:uppercase;color:#2B6A8C;margin:0 0 6px;}
+  .fmg-public-h{font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-weight:600;font-size:1.3rem;line-height:1.25;color:#0E2445;margin:0 0 4px;}
+  .fmg-public-ar{font-family:'Almarai','Atkinson Hyperlegible Next',system-ui,sans-serif;font-weight:600;font-size:1.08rem;color:#0E2445;margin:0 0 6px;text-align:left;}
+  .fmg-public-p{font-size:0.88rem;line-height:1.55;color:#5F6676;margin:0;}
   .fmg-public-go{flex-shrink:0;background:#2B6A8C;color:#fff;font-weight:600;font-size:0.86rem;border-radius:10px;padding:10px 16px;}
 </style>
 <section class="fmg-public" aria-label="For patients and families">
@@ -218,7 +218,7 @@ img{max-width:100%;height:auto;}
         <span class="cat-count">4 live · 11 planned</span>
       </a>
 
-      <a href="categories.html#cat-geri" class="cat-card" style="--tag-color:#1F5C55" data-tags="geriatrics the geriatrics field guide ihi 4ms · beers · stopp/start · full teaching guide falls assessment &amp; prevention  dementia workup in primary care  deprescribing in practice  frailty &amp; comprehensive geriatric assessment  advance care planning ">
+      <a href="categories.html#cat-geri" class="cat-card" style="--tag-color:#14325C" data-tags="geriatrics the geriatrics field guide ihi 4ms · beers · stopp/start · full teaching guide falls assessment &amp; prevention  dementia workup in primary care  deprescribing in practice  frailty &amp; comprehensive geriatric assessment  advance care planning ">
         <div class="cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a5 5 0 015 5v2a5 5 0 01-10 0V7a5 5 0 015-5z"/><path d="M5 20c0-3.5 3-6 7-6s7 2.5 7 6M17 14v7" stroke-linecap="round"/></svg></div>
         <h3>Geriatrics</h3>
         <p>Age-friendly care built on the 4Ms, plus the syndromes that fill a family clinic.</p>

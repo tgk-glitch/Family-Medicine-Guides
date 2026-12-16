@@ -7,25 +7,25 @@
 <meta content="Weight-based pediatric ER and urgent-care doses, fluids, KCl and transfusion calculators, PRAM, Westley, CDS and PECARN scores, and when to admit or refer." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&amp;family=Almarai:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
 /* Pediatric ER Doses (prefix-free, scoped to #pe) */
 /* Layout: a pocket instrument. Sticky weight bar on top, tabbed panels below, every number recalculates from one weight. */
 :root{
-  --bg:#F4F6F2; --card:#FFFFFF; --ink:#1B2A28; --mute:#4B5D59; --line:#D4DAD1;
-  --accent:#1F5C55; --accent-soft:#E3EEEA;
+  --bg:#FBFAF6; --card:#FFFFFF; --ink:#17263F; --mute:#5F6676; --line:#D9E0EA;
+  --accent:#14325C; --accent-soft:#E6ECF5;
   --fix:#B0392C; --fix-soft:#F8E6E3; --upd:#8A5A00; --upd-soft:#FBF1DA; --ok:#2C7A4B; --ok-soft:#E3F2E8;
-  --f-disp:'Fraunces',Georgia,serif;
-  --f-body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  --f-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
+  --f-disp:'Atkinson Hyperlegible Next',system-ui,sans-serif;
+  --f-body:'Atkinson Hyperlegible Next',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --f-mono:'Atkinson Hyperlegible Next',system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--f-body);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 .wrap{max-width:980px;margin:0 auto;width:100%;min-width:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 #pe h1,#pe h2,#pe h3{font-family:var(--f-disp);text-wrap:balance;margin:0;line-height:1.2}
-#pe h1{font-size:clamp(1.9rem,4.5vw,2.6rem);font-weight:600;letter-spacing:-0.015em;color:#123C38}
-#pe h2{font-size:1.35rem;font-weight:600;color:#123C38;margin-bottom:.25rem}
+#pe h1{font-size:clamp(1.9rem,4.5vw,2.6rem);font-weight:600;letter-spacing:-0.015em;color:#0E2445}
+#pe h2{font-size:1.35rem;font-weight:600;color:#0E2445;margin-bottom:.25rem}
 #pe h3{font-size:1.05rem;font-weight:600}
 #pe p{margin:.4rem 0}
 #pe small,.mute{color:var(--mute)}
@@ -69,14 +69,14 @@ td .capped{display:inline-block;margin-left:4px;font-size:.7rem;padding:1px 5px;
 .fmg-ar{display:none}
 html[data-lang="ar"] .fmg-en{display:none}
 html[data-lang="ar"] .fmg-ar{display:revert}
-[lang="ar"]{font-family:"IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,sans-serif;letter-spacing:0;text-transform:none}
-html[data-lang="ar"] h1,html[data-lang="ar"] h2,html[data-lang="ar"] h3,html[data-lang="ar"] .eyebrow,html[data-lang="ar"] .intro.fmg-ar,html[data-lang="ar"] html[data-lang="ar"] .agebadge{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;direction:rtl}
+[lang="ar"]{font-family:'Almarai','Atkinson Hyperlegible Next',system-ui,sans-serif"Noto Sans Arabic",Tahoma,sans-serif;letter-spacing:0;text-transform:none}
+html[data-lang="ar"] h1,html[data-lang="ar"] h2,html[data-lang="ar"] h3,html[data-lang="ar"] .eyebrow,html[data-lang="ar"] .intro.fmg-ar,html[data-lang="ar"] html[data-lang="ar"] .agebadge{font-family:'Almarai','Atkinson Hyperlegible Next',system-ui,sans-serif;direction:rtl}
 .arnote{direction:rtl;text-align:right;line-height:1.5}
-html[data-lang="ar"] .eyebrow{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;letter-spacing:0}
+html[data-lang="ar"] .eyebrow{font-family:'Almarai','Atkinson Hyperlegible Next',system-ui,sans-serif;letter-spacing:0}
 html[data-lang="ar"] .field label{text-transform:none;letter-spacing:0;font-size:.8rem}
 .langsw{display:inline-flex;max-width:100%;flex-wrap:wrap;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:8px 0 4px}
 .langsw button{border:none;background:transparent;color:var(--mute);padding:6px 12px;font:600 .82rem var(--f-body);cursor:pointer}
-.langsw button[lang="ar"]{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif}
+.langsw button[lang="ar"]{font-family:'Almarai','Atkinson Hyperlegible Next',system-ui,sans-serif}
 .langsw button[aria-pressed="true"]{background:var(--accent);color:var(--card)}
 .arnote{font-size:.9rem;color:var(--mute);margin:.5rem 0 0;max-width:65ch}
 .agebadge{font:600 .82rem var(--f-mono);font-variant-numeric:tabular-nums;color:var(--accent);background:var(--accent-soft);border-radius:5px;padding:6px 9px;align-self:center}

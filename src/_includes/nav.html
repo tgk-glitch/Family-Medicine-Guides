@@ -1,12 +1,12 @@
 <!-- FMG-NAV:START -->
 <style>
   .fmg-bar{
-    --n-paper:#F4F6F2; --n-ink:#1B2A28; --n-ink-soft:#4B5D59; --n-line:#D4DAD1;
-    --n-teal:#1F5C55; --n-teal-deep:#123C38; --n-amber:#C98A2C; --n-card:#FFFFFF;
-    box-sizing:border-box; font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+    --n-paper:#FBFAF6; --n-ink:#17263F; --n-ink-soft:#5F6676; --n-line:#D9E0EA;
+    --n-teal:#14325C; --n-teal-deep:#0E2445; --n-amber:#14325C; --n-card:#FFFFFF;
+    box-sizing:border-box; font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;
     position:sticky; top:0; z-index:900;
     -webkit-transform:translateZ(0); transform:translateZ(0); will-change:transform;  /* iOS: keeps the sticky bar attached during pinch-zoom */
-    background:rgba(244,246,242,0.94);
+    background:rgba(251,250,246,0.94);
     -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
     border-bottom:1px solid var(--n-line); padding:13px 20px;
   }
@@ -14,7 +14,7 @@
   .fmg-bar-row{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;}
   .fmg-wordmark{
     display:flex;align-items:center;gap:9px;
-    font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:1.02rem;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-weight:600;font-size:1.02rem;
     letter-spacing:-0.01em;color:var(--n-teal-deep);text-decoration:none;white-space:nowrap;
   }
   .fmg-wordmark:hover{color:var(--n-teal);}
@@ -29,30 +29,30 @@
   .fmg-menu{
     position:fixed;inset:0;background:#fff;z-index:1000;
     display:none;flex-direction:column;
-    font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;
   }
   .fmg-menu *{box-sizing:border-box;}
   .fmg-menu.fmg-menu-open{display:flex;}
   .fmg-menu-top{
     display:flex;align-items:center;justify-content:space-between;
-    padding:16px 20px;border-bottom:1px solid #D4DAD1;
+    padding:16px 20px;border-bottom:1px solid #D9E0EA;
   }
   .fmg-menu-close{
-    width:40px;height:40px;border-radius:9px;border:1px solid #D4DAD1;
-    background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#1B2A28;
+    width:40px;height:40px;border-radius:9px;border:1px solid #D9E0EA;
+    background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#17263F;
   }
   .fmg-menu-body{flex:1;overflow-y:auto;padding:8px 8px 40px;}
   .fmg-panel{display:none;padding:8px 12px;}
   .fmg-panel.fmg-panel-active{display:block;}
   .fmg-back{
     display:flex;align-items:center;gap:8px;background:none;border:none;
-    color:#4B5D59;font-size:0.92rem;font-weight:600;cursor:pointer;
+    color:#5F6676;font-size:0.92rem;font-weight:600;cursor:pointer;
     padding:14px 8px;margin-bottom:4px;
   }
   .fmg-row{
     display:flex;align-items:center;justify-content:space-between;
     padding:15px 8px;border-bottom:1px solid #E4E8E1;
-    text-decoration:none;color:#1B2A28;cursor:pointer;background:none;
+    text-decoration:none;color:#17263F;cursor:pointer;background:none;
     border-left:none;border-right:none;border-top:none;
     width:100%;text-align:left;font-family:inherit;gap:10px;
   }
@@ -60,18 +60,18 @@
   .fmg-row-dot{width:9px;height:9px;border-radius:50%;flex-shrink:0;}
   .fmg-row-text{min-width:0;}
   .fmg-row-text .fmg-row-label{font-weight:600;font-size:0.95rem;display:block;}
-  .fmg-row-text .fmg-row-sub{font-size:0.76rem;color:#4B5D59;display:block;margin-top:2px;}
-  .fmg-row.fmg-row-active .fmg-row-label{color:#1F5C55;}
+  .fmg-row-text .fmg-row-sub{font-size:0.76rem;color:#5F6676;display:block;margin-top:2px;}
+  .fmg-row.fmg-row-active .fmg-row-label{color:#14325C;}
   .fmg-row.fmg-row-disabled{opacity:0.55;cursor:default;}
-  .fmg-chev{color:#4B5D59;flex-shrink:0;}
+  .fmg-chev{color:#5F6676;flex-shrink:0;}
   .fmg-menu-section-label{
-    font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:0.66rem;
-    letter-spacing:0.08em;text-transform:uppercase;color:#4B5D59;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.66rem;
+    letter-spacing:0.08em;text-transform:uppercase;color:#5F6676;
     padding:16px 8px 6px;
   }
   .fmg-plan-pill{
-    font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.05em;
-    text-transform:uppercase;color:#4B5D59;background:#EBEEE7;
+    font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;font-size:0.6rem;letter-spacing:0.05em;
+    text-transform:uppercase;color:#5F6676;background:#EEF0F3;
     padding:3px 8px;border-radius:100px;flex-shrink:0;
   }
 </style>
@@ -99,12 +99,12 @@
 <div class="fmg-panel fmg-panel-active" data-panel="root">
 <button class="fmg-row" data-goto="cats"><span class="fmg-row-main"><span class="fmg-row-text"><span class="fmg-row-label">Browse by specialty</span><span class="fmg-row-sub">22 categories</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 <button class="fmg-row" data-goto="live"><span class="fmg-row-main"><span class="fmg-row-text"><span class="fmg-row-label">Live guides</span><span class="fmg-row-sub">Open now</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<a href="categories.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#4B5D59"></span><span class="fmg-row-text"><span class="fmg-row-label">Topic directory</span><span class="fmg-row-sub">Every topic, live and planned</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-<a href="resources.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#4B5D59"></span><span class="fmg-row-text"><span class="fmg-row-label">Resources</span><span class="fmg-row-sub">Saudi &amp; global references</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="categories.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#5F6676"></span><span class="fmg-row-text"><span class="fmg-row-label">Topic directory</span><span class="fmg-row-sub">Every topic, live and planned</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="resources.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#5F6676"></span><span class="fmg-row-text"><span class="fmg-row-label">Resources</span><span class="fmg-row-sub">Saudi &amp; global references</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 
 <!-- FMG-NAV-PUBLIC:START -->
 <a href="patients.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#2B6A8C"></span><span class="fmg-row-text"><span class="fmg-row-label">For patients &amp; families</span><span class="fmg-row-sub">Leaflets in Arabic &amp; English · للمرضى وأسرهم</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-<a href="about.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#123C38"></span><span class="fmg-row-text"><span class="fmg-row-label">About this site</span><span class="fmg-row-sub">Medical editor · how content is reviewed</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="about.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#0E2445"></span><span class="fmg-row-text"><span class="fmg-row-label">About this site</span><span class="fmg-row-sub">Medical editor · how content is reviewed</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 <!-- FMG-NAV-PUBLIC:END -->
 </div>
 <div class="fmg-panel" data-panel="cats">
@@ -136,7 +136,7 @@
 <div class="fmg-panel" data-panel="live">
 <button class="fmg-back" data-back="root"><svg width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M7 1L1 7l6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Back</button>
 <div class="fmg-menu-section-label">Open now</div>
-<a href="geriatrics.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#1F5C55"></span><span class="fmg-row-text"><span class="fmg-row-label">The Geriatrics Field Guide</span><span class="fmg-row-sub">IHI 4Ms teaching guide</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="geriatrics.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#14325C"></span><span class="fmg-row-text"><span class="fmg-row-label">The Geriatrics Field Guide</span><span class="fmg-row-sub">IHI 4Ms teaching guide</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 <a href="adult-asthma.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#2C7A6B"></span><span class="fmg-row-text"><span class="fmg-row-label">Adult Asthma</span><span class="fmg-row-sub">SINA 2024 · ACT calculator</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 <a href="asthma.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#C98A2C"></span><span class="fmg-row-text"><span class="fmg-row-label">Pediatric Asthma Field Guide</span><span class="fmg-row-sub">GINA 2026 · C-ACT · PRAM</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 <a href="dermatology.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#B08A2C"></span><span class="fmg-row-text"><span class="fmg-row-label">Dermatology</span><span class="fmg-row-sub">6 conditions · steroids · FTU calculator</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -197,13 +197,13 @@
 <div class="fmg-panel" data-panel="cat-geri">
 <button class="fmg-back" data-back="cats"><svg width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M7 1L1 7l6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Back</button>
 <div class="fmg-menu-section-label">Live</div>
-<a href="geriatrics.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#1F5C55"></span><span class="fmg-row-text"><span class="fmg-row-label">The Geriatrics Field Guide</span><span class="fmg-row-sub">IHI 4Ms · Beers · STOPP/START · full teaching guide</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="geriatrics.html" class="fmg-row"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#14325C"></span><span class="fmg-row-text"><span class="fmg-row-label">The Geriatrics Field Guide</span><span class="fmg-row-sub">IHI 4Ms · Beers · STOPP/START · full teaching guide</span></span></span><svg class="fmg-chev" width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M1 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 <div class="fmg-menu-section-label">Planned</div>
-<div class="fmg-row fmg-row-disabled"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#1F5C55"></span><span class="fmg-row-text"><span class="fmg-row-label">Falls assessment &amp; prevention</span></span></span><span class="fmg-plan-pill">Planned</span></div>
-<div class="fmg-row fmg-row-disabled"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#1F5C55"></span><span class="fmg-row-text"><span class="fmg-row-label">Dementia workup in primary care</span></span></span><span class="fmg-plan-pill">Planned</span></div>
-<div class="fmg-row fmg-row-disabled"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#1F5C55"></span><span class="fmg-row-text"><span class="fmg-row-label">Deprescribing in practice</span></span></span><span class="fmg-plan-pill">Planned</span></div>
-<div class="fmg-row fmg-row-disabled"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#1F5C55"></span><span class="fmg-row-text"><span class="fmg-row-label">Frailty &amp; comprehensive geriatric assessment</span></span></span><span class="fmg-plan-pill">Planned</span></div>
-<div class="fmg-row fmg-row-disabled"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#1F5C55"></span><span class="fmg-row-text"><span class="fmg-row-label">Advance care planning</span></span></span><span class="fmg-plan-pill">Planned</span></div>
+<div class="fmg-row fmg-row-disabled"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#14325C"></span><span class="fmg-row-text"><span class="fmg-row-label">Falls assessment &amp; prevention</span></span></span><span class="fmg-plan-pill">Planned</span></div>
+<div class="fmg-row fmg-row-disabled"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#14325C"></span><span class="fmg-row-text"><span class="fmg-row-label">Dementia workup in primary care</span></span></span><span class="fmg-plan-pill">Planned</span></div>
+<div class="fmg-row fmg-row-disabled"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#14325C"></span><span class="fmg-row-text"><span class="fmg-row-label">Deprescribing in practice</span></span></span><span class="fmg-plan-pill">Planned</span></div>
+<div class="fmg-row fmg-row-disabled"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#14325C"></span><span class="fmg-row-text"><span class="fmg-row-label">Frailty &amp; comprehensive geriatric assessment</span></span></span><span class="fmg-plan-pill">Planned</span></div>
+<div class="fmg-row fmg-row-disabled"><span class="fmg-row-main"><span class="fmg-row-dot" style="background:#14325C"></span><span class="fmg-row-text"><span class="fmg-row-label">Advance care planning</span></span></span><span class="fmg-plan-pill">Planned</span></div>
 </div>
 <div class="fmg-panel" data-panel="cat-cardio">
 <button class="fmg-back" data-back="cats"><svg width="8" height="14" viewBox="0 0 8 14" fill="none"><path d="M7 1L1 7l6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Back</button>
