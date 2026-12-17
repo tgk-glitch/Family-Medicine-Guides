@@ -21,3 +21,16 @@ On the full 17-page copy from the main PC (counselling.html is already there): r
   - `counselling-source/build_pdfs.py` (quick reference and quit-smoking leaflet). These two now carry the credit and AI-assistance lines in the footer. Note: this script still has fixed working paths at the top (`S`, `OUT`); edit them before running.
 - Fonts: `npm pack @fontsource/inter@5.3.0 @fontsource/fraunces@5.3.0 @fontsource/ibm-plex-sans-arabic@5.3.0`, unpack each to a folder named after the tarball, and point `FMG_FONTS` at the parent folder.
 - The one-off wiring scripts in this folder (`update_site.py`, `add_counselling_category.py`, `add_peds_er.py`, `add_peds_leaflets_site.py`) were written for earlier layouts. They are kept as a record. Do not re-run them without checking their anchors against the current pages.
+
+## Update, 13 Nov 2026: Saudi-priority test run (DRAFT, not clinically approved)
+
+`saudi-priority-source/` builds three bilingual draft pages from primary sources read on 13 Nov 2026:
+`infectious-disease.html` (Hajj and Umrah health, brucellosis), `heat-illness.html` and `immunization.html`.
+
+- `python3 tools/saudi-priority-source/build.py` writes the pages, refreshes their search entries and
+  regenerates `REVIEW.md` (lines with no source marker: these need the Medical Editor's sign-off).
+  Add `--final` only after sign-off: it removes the draft banner and names the reviewer in the stamp.
+- `wire_site.py` was run once to add the pages to the directory, menu and homepage, to recount every
+  category from its rows, and to give each topic that was listed twice a single home. Do not run it again.
+- Content lives in `content_*.py` as (English, Arabic) pairs. Every clinical line carries a numbered source
+  marker. Yellow boxes on the pages are open decisions for the Medical Editor.
